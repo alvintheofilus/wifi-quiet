@@ -1,0 +1,9 @@
+target/
+dist/
+node_modules/
+*.exe
+*.pdb
+*.ilk
+.env
+src-tauri/gen/
+.claude/
