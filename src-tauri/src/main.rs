@@ -13,6 +13,7 @@ pub struct AppState {
 
 fn main() {
     tauri::Builder::default()
+        .plugin(tauri_plugin_notification::init())
         .setup(|app| {
             tray::setup(app)?;
             Ok(())
